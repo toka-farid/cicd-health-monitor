@@ -1,0 +1,8 @@
+services:
+  cicd-health-monitor:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+    restart: unless-stopped
