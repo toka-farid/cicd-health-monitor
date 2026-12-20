@@ -7,9 +7,7 @@ health probes and resource limits.
 
 The service exposes pipeline-health endpoints and a transparent heuristic
 risk score for code changes, based on code churn, author experience, and test
-results. The heuristic is intentionally simple and explainable; it is inspired
-by my Master's research on intelligent CI/CD failure prediction using machine
-learning at Menoufia University.
+results. The heuristic is intentionally simple and explainable.
 
 ## Architecture
 
