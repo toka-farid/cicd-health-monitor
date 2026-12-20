@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cicd-health-monitor
+spec:
+  type: ClusterIP
+  selector:
+    app: cicd-health-monitor
+  ports:
+    - port: 80
+      targetPort: 8000
